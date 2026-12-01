@@ -6,15 +6,15 @@ I build backend services, APIs and business applications using the .NET ecosyste
 
 ## Professional development activity
 
-Self-hosted corporate GitLab · April 2025 – November 2026
+Self-hosted corporate GitLab · April 2025 – December 2026
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./activity-light.svg">
-  <img alt="Corporate GitLab daily activity for 2025 and 2026: 10,949 events, 6,156 push events, 379 active days, 103 projects with recorded activity" src="./activity-light.svg" width="920">
+  <img alt="Corporate GitLab daily activity: 10,956 events, 6,161 push events, 379 active days, 103 projects with recorded activity" src="./activity-light.svg" width="920">
 </picture>
 
-> Historical snapshot exported from my GitLab account on 30 November 2026. Figures represent recorded activity events, not unique authored commits. Project count represents distinct project IDs associated with events, not independently delivered projects. Coverage may be incomplete. This is a self-reported export, not an independently verified GitHub contribution graph. No corporate source code or internal repository identifiers are published.
+> Self-reported GitLab API snapshot, exported 01 December 2026 (UTC). Events are not unique authored commits. Project count means distinct project IDs associated with activity, not independently delivered projects. Coverage may be incomplete; this is not the native GitHub contribution graph. No corporate source code or internal repository identifiers are published.
 
 <details>
 <summary>Monthly activity breakdown</summary>
@@ -40,8 +40,8 @@ Self-hosted corporate GitLab · April 2025 – November 2026
 | 2026-08 | 1,060 | 644 | 21 |
 | 2026-09 | 952 | 564 | 19 |
 | 2026-10 | 497 | 238 | 7 |
-| 2026-11 | 561 | 290 | 21 |
-| **Total** | **10,949** | **6,156** | **379** |
+| 2026-11 | 568 | 295 | 21 |
+| **Total** | **10,956** | **6,161** | **379** |
 
 </details>
 
