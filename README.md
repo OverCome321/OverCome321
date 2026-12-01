@@ -56,8 +56,7 @@ Self-hosted corporate GitLab · April 2025 – December 2026
 | Project | Overview | Technologies |
 | :--- | :--- | :--- |
 | **[GutnovVitali](https://vitaligutnov.ru)** | Web platform, Telegram bot, administration and streaming integrations. | .NET, React, PostgreSQL, Docker |
-| **GuttaVPN** | VPN infrastructure and subscription management. | Xray, Linux, .NET |
-| **Veil Moor** | E-commerce platform for an artist. | Web development |
+| **[Veil Moor](https://24artist.ru/)** | E-commerce platform for an artist. | Web development |
 
 ---
 
