@@ -1,6 +1,6 @@
 # OverCome321
 
-**Middle Backend Developer · C# / .NET**
+**Backend Developer · C# / .NET**
 
 I build backend services, APIs and business applications using the .NET ecosystem. My focus is on reliable integrations, relational databases, asynchronous processing and maintainable architecture.
 
@@ -57,7 +57,7 @@ Self-hosted corporate GitLab · April 2025 – December 2026
 | Project | Overview | Technologies |
 | :--- | :--- | :--- |
 | **[GutnovVitali](https://vitaligutnov.ru)** | Web platform, Telegram bot, administration and streaming integrations. | .NET, React, PostgreSQL, Docker |
-| **[Veil Moor](https://24artist.ru/)** | E-commerce platform for an artist. | Web development |
+| **[Veil Moor](https://24artist.ru/)** | E-commerce platform for an artist. | .NET, React, PostgreSQL, Docker |
 
 ---
 
