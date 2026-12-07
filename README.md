@@ -11,10 +11,10 @@ Self-hosted corporate GitLab · April 2025 – December 2026
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./activity-light.svg">
-  <img alt="Corporate GitLab daily activity: 11,008 events, 6,190 push events, 383 active days, 103 projects with recorded activity" src="./activity-light.svg" width="920">
+  <img alt="Corporate GitLab daily activity: 11,031 events, 6,201 push events, 384 active days, 103 projects with recorded activity" src="./activity-light.svg" width="920">
 </picture>
 
-> Self-reported GitLab API snapshot, exported 04 December 2026 (UTC). Events are not unique authored commits. Project count means distinct project IDs associated with activity, not independently delivered projects. Coverage may be incomplete; this is not the native GitHub contribution graph. No corporate source code or internal repository identifiers are published.
+> Self-reported GitLab API snapshot, exported 07 December 2026 (UTC). Events are not unique authored commits. Project count means distinct project IDs associated with activity, not independently delivered projects. Coverage may be incomplete; this is not the native GitHub contribution graph. No corporate source code or internal repository identifiers are published.
 
 <details>
 <summary>Monthly activity breakdown</summary>
@@ -41,8 +41,8 @@ Self-hosted corporate GitLab · April 2025 – December 2026
 | 2026-09 | 952 | 564 | 19 |
 | 2026-10 | 497 | 238 | 7 |
 | 2026-11 | 568 | 295 | 21 |
-| 2026-12 | 52 | 29 | 4 |
-| **Total** | **11,008** | **6,190** | **383** |
+| 2026-12 | 75 | 40 | 5 |
+| **Total** | **11,031** | **6,201** | **384** |
 
 </details>
 
